@@ -1,0 +1,129 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  color: #5E3D1D;
+}
+
+.auth-container {
+  display: flex;
+  height: 100vh;
+}
+
+.auth-left {
+  flex: 1;
+  background-color: #5E3D1D;
+  color: #FAD3D8;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+  text-align: center;
+}
+
+.auth-left h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.auth-left span {
+  color: #E5E4E2;
+  font-weight: 600;
+}
+
+.auth-left p {
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.switch-btn {
+  color: #5E3D1D;
+  background-color: #FAD3D8;
+  padding: 10px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.switch-btn:hover {
+  background-color: #E5E4E2;
+}
+
+.auth-right {
+  flex: 1;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+}
+
+.auth-right h2 {
+  color: #5E3D1D;
+  font-size: 26px;
+  margin-bottom: 25px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 320px;
+}
+
+.auth-form input {
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1.5px solid #E5E4E2;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.auth-form input:focus {
+  border-color: #5E3D1D;
+}
+
+.auth-form button {
+  background-color: #5E3D1D;
+  color: #FAD3D8;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.auth-form button:hover {
+  background-color: #3c2613;
+}
+
+.auth-alt {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.social-login {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.social-login button {
+  padding: 8px 16px;
+  border: 1px solid #E5E4E2;
+  background-color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.social-login button:hover {
+  background-color: #FAD3D8;
+  color: #5E3D1D;
+}

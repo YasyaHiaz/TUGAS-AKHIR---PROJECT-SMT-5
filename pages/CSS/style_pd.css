@@ -1,0 +1,1692 @@
+.product-details {
+  background-color: #ffffff;
+  overflow: hidden;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 3496px;
+  position: relative;
+}
+
+.product-details .rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 60px;
+  background-color: #fad3d8;
+}
+
+.product-details .sign-up-and-GET {
+  position: absolute;
+  top: 21px;
+  left: calc(50.00% - 199px);
+  width: 306px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper {
+  font-weight: 500;
+}
+
+.product-details .span {
+  font-weight: 600;
+}
+
+.product-details .div {
+  position: absolute;
+  top: 21px;
+  left: calc(50.00% + 107px);
+  width: 93px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: underline;
+}
+
+.product-details .group {
+  position: absolute;
+  top: 60px;
+  left: calc(50.00% - 720px);
+  width: 1440px;
+  height: 98px;
+  display: flex;
+  background-color: #ffffff;
+}
+
+.product-details .LOGO-NAMA {
+  margin-top: 21.7px;
+  width: 174.15px;
+  height: 54.45px;
+  margin-left: 111.1px;
+  aspect-ratio: 3.2;
+  object-fit: cover;
+}
+
+.product-details .navbar {
+  margin-top: 35.7px;
+  width: 706px;
+  margin-left: 89.7px;
+  display: flex;
+  gap: 29px;
+}
+
+.product-details .text-wrapper-2 {
+  width: 49px;
+  height: 24.5px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-3 {
+  width: 42px;
+  height: 24.5px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-4 {
+  width: 64px;
+  height: 24.5px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-5 {
+  width: 35px;
+  height: 24.5px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-6 {
+  width: 98px;
+  height: 24.5px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-7 {
+  width: 73px;
+  height: 24.5px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-8 {
+  width: 90px;
+  height: 24.5px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-9 {
+  width: 36px;
+  height: 24.5px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .iconoir-search {
+  margin-top: 35.8px;
+  width: 23.24px;
+  height: 23.24px;
+  margin-left: 69.9px;
+  aspect-ratio: 1;
+}
+
+.product-details .img {
+  margin-top: 35.9px;
+  width: 24.25px;
+  height: 24.25px;
+  margin-left: 24.8px;
+  aspect-ratio: 1;
+}
+
+.product-details .mage-user {
+  margin-top: 35.8px;
+  width: 23.24px;
+  height: 23.24px;
+  margin-left: 24.8px;
+  aspect-ratio: 1;
+}
+
+.product-details .rectangle-2 {
+  position: absolute;
+  top: 158px;
+  left: calc(50.00% - 720px);
+  width: 1440px;
+  height: 210px;
+  background-color: #f5f5f5;
+}
+
+.product-details .text-wrapper-10 {
+  position: absolute;
+  top: 200px;
+  left: calc(50.00% - 167px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 44px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .p {
+  position: absolute;
+  top: 290px;
+  left: calc(50.00% - 191px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-11 {
+  position: absolute;
+  top: 457px;
+  left: calc(50.00% + 16px);
+  width: 48px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #a9a9a9;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .group-2 {
+  position: absolute;
+  left: calc(50.00% - 720px);
+  bottom: 0;
+  width: 1484px;
+  height: 498px;
+}
+
+.product-details .rectangle-3 {
+  position: absolute;
+  left: calc(50.00% - 742px);
+  bottom: 0;
+  width: 1440px;
+  height: 498px;
+  background-color: #fad3d8;
+}
+
+.product-details .line {
+  position: absolute;
+  top: 347px;
+  left: calc(50.00% - 622px);
+  width: 1200px;
+  height: 2px;
+}
+
+.product-details .text-wrapper-12 {
+  position: absolute;
+  top: 404px;
+  left: calc(50.00% - 622px);
+  width: 496px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #5e3d1d;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-13 {
+  position: absolute;
+  top: 399px;
+  left: calc(50.00% + 411px);
+  width: 55px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-14 {
+  top: 399px;
+  left: calc(50.00% + 519px);
+  width: 31px;
+  font-weight: 600;
+  color: #5e3d1d;
+  font-size: 15px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .line-2 {
+  position: absolute;
+  top: 403px;
+  left: 1244px;
+  width: 2px;
+  height: 19px;
+}
+
+.product-details .text-wrapper-15 {
+  position: absolute;
+  top: 161px;
+  left: calc(50.00% - 622px);
+  width: 361px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .ellipse {
+  left: 120px;
+  position: absolute;
+  top: 254px;
+  width: 48px;
+  height: 48px;
+  background-color: #fceced;
+  border-radius: 24px / 24.05px;
+}
+
+.product-details .ellipse-2 {
+  left: 178px;
+  position: absolute;
+  top: 254px;
+  width: 48px;
+  height: 48px;
+  background-color: #fceced;
+  border-radius: 24px / 24.05px;
+}
+
+.product-details .ellipse-3 {
+  left: 236px;
+  position: absolute;
+  top: 254px;
+  width: 48px;
+  height: 48px;
+  background-color: #fceced;
+  border-radius: 24px / 24.05px;
+}
+
+.product-details .ellipse-4 {
+  left: 294px;
+  position: absolute;
+  top: 254px;
+  width: 48px;
+  height: 48px;
+  background-color: #fceced;
+  border-radius: 24px / 24.05px;
+}
+
+.product-details .ellipse-5 {
+  left: 352px;
+  position: absolute;
+  top: 254px;
+  width: 48px;
+  height: 48px;
+  background-color: #fceced;
+  border-radius: 24px / 24.05px;
+}
+
+.product-details .text-wrapper-16 {
+  position: absolute;
+  top: 80px;
+  left: calc(50.00% - 203px);
+  width: 102px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #5e3d1d;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-17 {
+  position: absolute;
+  top: 138px;
+  left: calc(50.00% - 203px);
+  width: 68px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-18 {
+  position: absolute;
+  top: 138px;
+  left: calc(50.00% - 50px);
+  width: 89px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-19 {
+  position: absolute;
+  top: 140px;
+  left: calc(50.00% + 193px);
+  width: 56px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-20 {
+  position: absolute;
+  top: 140px;
+  left: calc(50.00% + 422px);
+  width: 125px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-21 {
+  position: absolute;
+  top: 186px;
+  left: calc(50.00% + 422px);
+  width: 195px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-22 {
+  position: absolute;
+  top: 232px;
+  left: calc(50.00% + 422px);
+  width: 143px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .user-terms-condition {
+  position: absolute;
+  top: 186px;
+  left: calc(50.00% + 192px);
+  width: 178px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-23 {
+  position: absolute;
+  top: 232px;
+  left: calc(50.00% + 193px);
+  width: 98px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-24 {
+  position: absolute;
+  top: 184px;
+  left: calc(50.00% - 50px);
+  width: 127px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-25 {
+  position: absolute;
+  top: 230px;
+  left: calc(50.00% - 50px);
+  width: 50px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-26 {
+  position: absolute;
+  top: 277px;
+  left: calc(50.00% - 50px);
+  width: 30px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-27 {
+  position: absolute;
+  top: 184px;
+  left: calc(50.00% - 203px);
+  width: 34px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-28 {
+  top: 230px;
+  left: calc(50.00% - 203px);
+  width: 84px;
+  font-weight: 500;
+  font-size: 15px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  color: #5e3d1d;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-29 {
+  position: absolute;
+  top: 277px;
+  left: calc(50.00% - 203px);
+  width: 52px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-30 {
+  position: absolute;
+  top: 80px;
+  left: calc(50.00% - 50px);
+  width: 192px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #5e3d1d;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-31 {
+  position: absolute;
+  top: 80px;
+  left: calc(50.00% + 193px);
+  width: 163px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #5e3d1d;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-32 {
+  top: 80px;
+  left: calc(50.00% + 422px);
+  width: 126px;
+  font-weight: 600;
+  font-size: 20px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  color: #5e3d1d;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .weui-arrow-outlined {
+  position: absolute;
+  top: 399px;
+  left: 1214px;
+  width: 12px;
+  height: 24px;
+  transform: rotate(90deg);
+  aspect-ratio: 0.5;
+}
+
+.product-details .vector {
+  position: absolute;
+  width: 59.45%;
+  height: 54.04%;
+  top: 35.16%;
+  left: -3.88%;
+  transform: rotate(-90deg);
+}
+
+.product-details .vector-wrapper {
+  position: absolute;
+  top: 399px;
+  left: 1299px;
+  width: 12px;
+  height: 24px;
+  transform: rotate(90deg);
+  aspect-ratio: 0.5;
+}
+
+.product-details .ic-baseline-facebook {
+  left: 132px;
+  position: absolute;
+  top: 266px;
+  width: 24px;
+  height: 24px;
+  aspect-ratio: 1;
+}
+
+.product-details .iconoir-youtube {
+  position: absolute;
+  top: 266px;
+  left: 190px;
+  width: 24px;
+  height: 24px;
+  aspect-ratio: 1;
+}
+
+.product-details .mdi-instagram {
+  position: absolute;
+  top: 266px;
+  left: 248px;
+  width: 24px;
+  height: 24px;
+  aspect-ratio: 1;
+}
+
+.product-details .ic-baseline-tiktok {
+  left: 306px;
+  position: absolute;
+  top: 266px;
+  width: 24px;
+  height: 24px;
+  aspect-ratio: 1;
+}
+
+.product-details .prime-twitter {
+  position: absolute;
+  top: 268px;
+  left: 367px;
+  width: 19px;
+  height: 19px;
+  aspect-ratio: 1;
+}
+
+.product-details .fatimah-collection {
+  position: absolute;
+  top: 12px;
+  left: 120px;
+  width: 109px;
+  height: 138px;
+  aspect-ratio: 0.79;
+  object-fit: cover;
+}
+
+.product-details .text-wrapper-33 {
+  position: absolute;
+  top: 2029px;
+  left: calc(50.00% - 280px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 45px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .group-3 {
+  position: absolute;
+  top: 2146px;
+  left: 530px;
+  width: 381px;
+  height: 621px;
+}
+
+.product-details .rectangle-4 {
+  position: absolute;
+  top: 454px;
+  left: 0;
+  width: 379px;
+  height: 167px;
+  background-color: #fafafa;
+  border: 2px solid;
+  border-color: #e6e6e6;
+}
+
+.product-details .rectangle-5 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 379px;
+  height: 456px;
+}
+
+.product-details .group-4 {
+  position: absolute;
+  top: 473px;
+  left: 18px;
+  width: 290px;
+  height: 115px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.product-details .text-wrapper-34 {
+  width: 57px;
+  height: 21px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-35 {
+  width: 284px;
+  height: 46px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-36 {
+  width: 111px;
+  height: 30px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .material-symbols {
+  position: absolute;
+  top: 477px;
+  left: 305px;
+  width: 24px;
+  height: 24px;
+  aspect-ratio: 1;
+}
+
+.product-details .text-wrapper-37 {
+  position: absolute;
+  top: 477px;
+  left: 332px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .group-5 {
+  position: absolute;
+  top: 2146px;
+  left: 941px;
+  width: 381px;
+  height: 621px;
+}
+
+.product-details .group-6 {
+  position: absolute;
+  width: 1219px;
+  height: 67px;
+  top: 2858px;
+  left: 112px;
+  display: flex;
+  gap: 73px;
+}
+
+.product-details .group-7 {
+  width: 355px;
+  height: 63px;
+  position: relative;
+}
+
+.product-details .text-wrapper-38 {
+  position: absolute;
+  top: 0;
+  left: 76px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 25px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-39 {
+  position: absolute;
+  top: 39px;
+  left: 76px;
+  width: 275px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .ph-package-light {
+  position: absolute;
+  top: 2px;
+  left: 0;
+  width: 57px;
+  height: 58px;
+  aspect-ratio: 1;
+}
+
+.product-details .group-8 {
+  margin-top: 1px;
+  width: 359px;
+  height: 62px;
+  position: relative;
+}
+
+.product-details .text-wrapper-40 {
+  position: absolute;
+  top: 38px;
+  left: 76px;
+  width: 275px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .solar-wallet-outline {
+  position: absolute;
+  top: 5px;
+  left: 0;
+  width: 61px;
+  height: 57px;
+  aspect-ratio: 1;
+}
+
+.product-details .group-9 {
+  margin-top: 1px;
+  width: 363px;
+  height: 66px;
+  position: relative;
+}
+
+.product-details .text-wrapper-41 {
+  position: absolute;
+  top: 0;
+  left: 84px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 25px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-42 {
+  position: absolute;
+  top: 37px;
+  left: 84px;
+  width: 275px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .material-symbols-2 {
+  position: absolute;
+  top: 1px;
+  left: 0;
+  width: 65px;
+  height: 65px;
+  aspect-ratio: 1;
+}
+
+.product-details .text-wrapper-43 {
+  position: absolute;
+  top: 1982px;
+  left: calc(50.00% - 86px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .line-3 {
+  position: absolute;
+  top: 1525px;
+  left: 120px;
+  width: 276px;
+  height: 2px;
+}
+
+.product-details .line-4 {
+  position: absolute;
+  top: 1525px;
+  left: 539px;
+  width: 781px;
+  height: 2px;
+}
+
+.product-details .line-5 {
+  position: absolute;
+  top: 1524px;
+  left: 397px;
+  width: 141px;
+  height: 4px;
+}
+
+.product-details .group-10 {
+  position: absolute;
+  top: 839px;
+  left: 737px;
+  width: 210px;
+  height: 34px;
+}
+
+.product-details .rectangle-6 {
+  position: absolute;
+  top: 442px;
+  left: 121px;
+  width: 585px;
+  height: 749px;
+  object-fit: cover;
+}
+
+.product-details .rectangle-7 {
+  position: absolute;
+  top: 1204px;
+  left: 121px;
+  width: 138px;
+  height: 165px;
+  object-fit: cover;
+}
+
+.product-details .rectangle-8 {
+  position: absolute;
+  top: 1204px;
+  left: 270px;
+  width: 138px;
+  height: 165px;
+  object-fit: cover;
+}
+
+.product-details .rectangle-9 {
+  position: absolute;
+  top: 1204px;
+  left: 419px;
+  width: 138px;
+  height: 165px;
+  object-fit: cover;
+}
+
+.product-details .rectangle-10 {
+  position: absolute;
+  top: 1204px;
+  left: 568px;
+  width: 138px;
+  height: 165px;
+  object-fit: cover;
+}
+
+.product-details .rectangle-11 {
+  position: absolute;
+  top: 1068px;
+  left: 824px;
+  width: 80px;
+  height: 36px;
+  background-color: #ecf9f2;
+  border: 1.5px solid;
+  border-color: #42bb81;
+}
+
+.product-details .rectangle-12 {
+  position: absolute;
+  top: 944px;
+  left: 737px;
+  width: 77px;
+  height: 50px;
+  border: 1.5px solid;
+  border-color: #d9d9d9;
+}
+
+.product-details .rectangle-13 {
+  position: absolute;
+  top: 944px;
+  left: 826px;
+  width: 77px;
+  height: 50px;
+  border: 1.5px solid;
+  border-color: #d9d9d9;
+}
+
+.product-details .rectangle-14 {
+  position: absolute;
+  top: 944px;
+  left: 915px;
+  width: 77px;
+  height: 50px;
+  background-color: #fad3d8;
+}
+
+.product-details .rectangle-15 {
+  position: absolute;
+  top: 944px;
+  left: 1004px;
+  width: 77px;
+  height: 50px;
+  border: 1.5px solid;
+  border-color: #d9d9d9;
+}
+
+.product-details .rectangle-16 {
+  position: absolute;
+  top: 944px;
+  left: 1093px;
+  width: 77px;
+  height: 50px;
+  border: 1.5px solid;
+  border-color: #d9d9d9;
+}
+
+.product-details .rectangle-17 {
+  position: absolute;
+  top: 944px;
+  left: 1182px;
+  width: 77px;
+  height: 50px;
+  border: 1.5px solid;
+  border-color: #d9d9d9;
+}
+
+.product-details .group-11 {
+  position: absolute;
+  top: 1136px;
+  left: 920px;
+  width: 161px;
+  height: 59px;
+  background-color: #5e3d1d;
+}
+
+.product-details .rectangle-18 {
+  position: absolute;
+  top: 1136px;
+  left: 1091px;
+  width: 161px;
+  height: 59px;
+  background-color: #ffc7ce;
+}
+
+.product-details .rectangle-19 {
+  position: absolute;
+  top: 1136px;
+  left: 1263px;
+  width: 58px;
+  height: 59px;
+  border: 1.5px solid;
+  border-color: #d9d9d9;
+}
+
+.product-details .text-wrapper-44 {
+  position: absolute;
+  top: 487px;
+  left: 736px;
+  width: 670px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 27px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-45 {
+  position: absolute;
+  top: 1478px;
+  left: 397px;
+  width: 139px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 22px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-46 {
+  position: absolute;
+  top: 1478px;
+  left: calc(50.00% - 126px);
+  width: 253px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 22px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-47 {
+  position: absolute;
+  top: 1478px;
+  left: calc(50.00% + 200px);
+  width: 80px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 22px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .group-12 {
+  position: absolute;
+  top: 587px;
+  left: calc(50.00% + 16px);
+  width: 303px;
+  height: 31px;
+}
+
+.product-details .text-wrapper-48 {
+  position: absolute;
+  top: 3px;
+  left: calc(50.00% - 14px);
+  width: 34px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-49 {
+  position: absolute;
+  top: 3px;
+  left: calc(50.00% + 20px);
+  width: 127px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .group-13 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 135px;
+  height: 31px;
+}
+
+.product-details .material-symbols-3 {
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 31px;
+  height: 31px;
+  aspect-ratio: 1;
+}
+
+.product-details .material-symbols-4 {
+  left: 26px;
+  position: absolute;
+  top: 0;
+  width: 31px;
+  height: 31px;
+  aspect-ratio: 1;
+}
+
+.product-details .material-symbols-5 {
+  left: 52px;
+  position: absolute;
+  top: 0;
+  width: 31px;
+  height: 31px;
+  aspect-ratio: 1;
+}
+
+.product-details .material-symbols-6 {
+  left: 78px;
+  position: absolute;
+  top: 0;
+  width: 31px;
+  height: 31px;
+  aspect-ratio: 1;
+}
+
+.product-details .material-symbols-7 {
+  left: 104px;
+  position: absolute;
+  top: 0;
+  width: 31px;
+  height: 31px;
+  aspect-ratio: 1;
+}
+
+.product-details .text-wrapper-50 {
+  top: 640px;
+  left: 736px;
+  font-weight: 500;
+  color: #000000;
+  font-size: 26px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-51 {
+  top: 709px;
+  left: 736px;
+  width: 543px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-52 {
+  top: 1644px;
+  left: 121px;
+  width: 1138px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .color-blue {
+  position: absolute;
+  top: 793px;
+  left: calc(50.00% + 17px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: transparent;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-53 {
+  font-weight: 600;
+  color: #000000;
+}
+
+.product-details .text-wrapper-54 {
+  font-weight: 500;
+  color: #000000;
+}
+
+.product-details .text-wrapper-55 {
+  font-weight: 500;
+  color: #404040;
+}
+
+.product-details .size-l {
+  position: absolute;
+  top: 899px;
+  left: calc(50.00% + 17px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: transparent;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-56 {
+  color: #000000;
+}
+
+.product-details .text-wrapper-57 {
+  color: #404040;
+}
+
+.product-details .text-wrapper-58 {
+  top: 955px;
+  left: calc(50.00% + 48px);
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-59 {
+  position: absolute;
+  top: 955px;
+  left: calc(50.00% + 136px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-60 {
+  top: 955px;
+  left: calc(50.00% + 230px);
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-61 {
+  position: absolute;
+  top: 955px;
+  left: calc(50.00% + 313px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-62 {
+  position: absolute;
+  top: 955px;
+  left: calc(50.00% + 396px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-63 {
+  position: absolute;
+  top: 955px;
+  left: calc(50.00% + 479px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-64 {
+  position: absolute;
+  top: 1009px;
+  left: calc(50.00% + 17px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: underline;
+}
+
+.product-details .text-wrapper-65 {
+  position: absolute;
+  top: 1077px;
+  left: calc(50.00% + 120px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #42bb81;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-66 {
+  position: absolute;
+  top: 1072px;
+  left: calc(50.00% + 17px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: underline;
+}
+
+.product-details .text-wrapper-67 {
+  position: absolute;
+  top: 1153px;
+  left: calc(50.00% + 415px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 17px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-68 {
+  position: absolute;
+  top: 1153px;
+  left: calc(50.00% + 230px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 17px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-69 {
+  position: absolute;
+  top: 1342px;
+  left: calc(50.00% + 17px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-70 {
+  position: absolute;
+  top: 1301px;
+  left: calc(50.00% + 17px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .text-wrapper-71 {
+  position: absolute;
+  top: 1260px;
+  left: calc(50.00% + 17px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .line-6 {
+  position: absolute;
+  top: 1232px;
+  left: 737px;
+  width: 584px;
+  height: 2px;
+}
+
+.product-details .group-14 {
+  position: absolute;
+  top: 1344px;
+  left: 806px;
+  width: 184px;
+  height: 24px;
+  display: flex;
+  gap: 17px;
+}
+
+.product-details .img-2 {
+  width: 24px;
+  height: 24px;
+  aspect-ratio: 1;
+}
+
+.product-details .img-wrapper {
+  width: 25px;
+  height: 24px;
+  position: relative;
+  aspect-ratio: 1;
+}
+
+.product-details .vector-2 {
+  position: absolute;
+  width: 83.33%;
+  height: 83.33%;
+  top: 8.33%;
+  left: 8.33%;
+}
+
+.product-details .prime-twitter-2 {
+  margin-top: 2px;
+  width: 19px;
+  height: 19px;
+  aspect-ratio: 1;
+}
+
+.product-details .icon-park-outline {
+  position: absolute;
+  top: 1152px;
+  left: 1278px;
+  width: 28px;
+  height: 28px;
+  aspect-ratio: 1;
+}
+
+.product-details .group-15 {
+  position: absolute;
+  top: 1136px;
+  left: calc(50.00% + 17px);
+  width: 175px;
+  height: 59px;
+}
+
+.product-details .group-16 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 173px;
+  height: 59px;
+}
+
+.product-details .rectangle-20 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 57px;
+  height: 59px;
+  border: 1.5px solid;
+  border-color: #dddddd;
+}
+
+.product-details .rectangle-21 {
+  position: absolute;
+  top: 0;
+  left: 56px;
+  width: 59px;
+  height: 59px;
+  border: 1.5px solid;
+  border-color: #dddddd;
+}
+
+.product-details .rectangle-22 {
+  position: absolute;
+  top: 0;
+  left: 114px;
+  width: 59px;
+  height: 59px;
+  border: 1.5px solid;
+  border-color: #dddddd;
+}
+
+.product-details .text-wrapper-72 {
+  position: absolute;
+  top: 18px;
+  left: calc(50.00% - 6px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.product-details .ic-round-plus {
+  left: 130px;
+  position: absolute;
+  top: 16px;
+  width: 28px;
+  height: 28px;
+  aspect-ratio: 1;
+}
+
+.product-details .ic-round-minus {
+  left: 15px;
+  position: absolute;
+  top: 16px;
+  width: 28px;
+  height: 28px;
+  aspect-ratio: 1;
+}
+
+.product-details .rectangle-23 {
+  position: absolute;
+  top: 784px;
+  left: 152px;
+  width: 65px;
+  height: 66px;
+  background-color: #ffc7ce;
+}
+
+.product-details .rectangle-24 {
+  position: absolute;
+  top: 784px;
+  left: 611px;
+  width: 65px;
+  height: 66px;
+  background-color: #ffffff;
+}
+
+.product-details .material-symbols-8 {
+  position: absolute;
+  top: 1080px;
+  left: 795px;
+  width: 12px;
+  height: 12px;
+  aspect-ratio: 1;
+}
+
+.product-details .fluent-ios-arrow {
+  position: absolute;
+  top: 805px;
+  left: 173px;
+  width: 24px;
+  height: 24px;
+  aspect-ratio: 1;
+}
+
+.product-details .fluent-ios-arrow-2 {
+  position: absolute;
+  top: 805px;
+  left: 632px;
+  width: 24px;
+  height: 24px;
+  aspect-ratio: 1;
+}
+
+.product-details .text-wrapper-73 {
+  top: 1572px;
+  left: 120px;
+  width: 886px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}

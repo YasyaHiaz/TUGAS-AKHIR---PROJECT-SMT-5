@@ -1,0 +1,2 @@
+<?php // forgot password placeholder
+?>

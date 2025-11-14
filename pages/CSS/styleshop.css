@@ -1,0 +1,2017 @@
+.shop-page {
+  background-color: #ffffff;
+  overflow: hidden;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 3374px;
+  position: relative;
+}
+
+.shop-page .rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 60px;
+  background-color: #fad3d8;
+}
+
+.shop-page .sign-up-and-GET {
+  position: absolute;
+  top: 21px;
+  left: calc(50.00% - 199px);
+  width: 306px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper {
+  font-weight: 500;
+}
+
+.shop-page .span {
+  font-weight: 600;
+}
+
+.shop-page .div {
+  position: absolute;
+  top: 21px;
+  left: calc(50.00% + 107px);
+  width: 93px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: underline;
+}
+
+.shop-page .group {
+  position: absolute;
+  top: 61px;
+  left: calc(50.00% - 720px);
+  width: 1440px;
+  height: 97px;
+  display: flex;
+  background-color: #ffffff;
+}
+
+.shop-page .LOGO-NAMA {
+  margin-top: 21.4px;
+  width: 173.26px;
+  height: 54.17px;
+  margin-left: 111.6px;
+  aspect-ratio: 3.2;
+  object-fit: cover;
+}
+
+.shop-page .navbar {
+  margin-top: 35.4px;
+  width: 706px;
+  margin-left: 90.2px;
+  display: flex;
+  gap: 29px;
+}
+
+.shop-page .text-wrapper-2 {
+  width: 49px;
+  height: 24.25px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-3 {
+  width: 42px;
+  height: 24.25px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-4 {
+  width: 64px;
+  height: 24.25px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-5 {
+  width: 35px;
+  height: 24.25px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-6 {
+  width: 98px;
+  height: 24.25px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-7 {
+  width: 73px;
+  height: 24.25px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-8 {
+  width: 90px;
+  height: 24.25px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-9 {
+  width: 36px;
+  height: 24.25px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .iconoir-search {
+  margin-top: 35.4px;
+  width: 23.12px;
+  height: 23.12px;
+  margin-left: 69.9px;
+  aspect-ratio: 1;
+}
+
+.shop-page .img {
+  margin-top: 35.4px;
+  width: 24.12px;
+  height: 24.12px;
+  margin-left: 24.9px;
+  aspect-ratio: 1;
+}
+
+.shop-page .mage-user {
+  margin-top: 35.4px;
+  width: 23.12px;
+  height: 23.12px;
+  margin-left: 24.9px;
+  aspect-ratio: 1;
+}
+
+.shop-page .rectangle-2 {
+  position: absolute;
+  top: 158px;
+  left: calc(50.00% - 720px);
+  width: 1440px;
+  height: 212px;
+  background-color: #f5f5f5;
+}
+
+.shop-page .text-wrapper-10 {
+  position: absolute;
+  top: 206px;
+  left: calc(50.00% - 57px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 44px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-11 {
+  position: absolute;
+  top: 290px;
+  left: calc(50.00% - 59px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-12 {
+  position: absolute;
+  top: 518px;
+  left: calc(50.00% + 422px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: underline;
+}
+
+.shop-page .text-wrapper-13 {
+  position: absolute;
+  top: 518px;
+  left: calc(50.00% - 294px);
+  width: 88px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .group-2 {
+  position: absolute;
+  left: calc(50.00% - 720px);
+  bottom: 0;
+  width: 1484px;
+  height: 498px;
+}
+
+.shop-page .rectangle-3 {
+  position: absolute;
+  left: calc(50.00% - 742px);
+  bottom: 0;
+  width: 1440px;
+  height: 498px;
+  background-color: #fad3d8;
+}
+
+.shop-page .line {
+  position: absolute;
+  top: 347px;
+  left: calc(50.00% - 622px);
+  width: 1200px;
+  height: 2px;
+}
+
+.shop-page .p {
+  position: absolute;
+  top: 404px;
+  left: calc(50.00% - 622px);
+  width: 496px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #5e3d1d;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-14 {
+  position: absolute;
+  top: 399px;
+  left: calc(50.00% + 411px);
+  width: 55px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-15 {
+  top: 399px;
+  left: calc(50.00% + 519px);
+  width: 31px;
+  font-weight: 600;
+  color: #5e3d1d;
+  font-size: 15px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .line-2 {
+  position: absolute;
+  top: 403px;
+  left: 1244px;
+  width: 2px;
+  height: 19px;
+}
+
+.shop-page .text-wrapper-16 {
+  position: absolute;
+  top: 161px;
+  left: calc(50.00% - 622px);
+  width: 361px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .ellipse {
+  position: absolute;
+  top: 254px;
+  left: 120px;
+  width: 48px;
+  height: 48px;
+  background-color: #fceced;
+  border-radius: 24px / 24.05px;
+}
+
+.shop-page .ellipse-2 {
+  position: absolute;
+  top: 254px;
+  left: 178px;
+  width: 48px;
+  height: 48px;
+  background-color: #fceced;
+  border-radius: 24px / 24.05px;
+}
+
+.shop-page .ellipse-3 {
+  position: absolute;
+  top: 254px;
+  left: 236px;
+  width: 48px;
+  height: 48px;
+  background-color: #fceced;
+  border-radius: 24px / 24.05px;
+}
+
+.shop-page .ellipse-4 {
+  position: absolute;
+  top: 254px;
+  left: 294px;
+  width: 48px;
+  height: 48px;
+  background-color: #fceced;
+  border-radius: 24px / 24.05px;
+}
+
+.shop-page .ellipse-5 {
+  position: absolute;
+  top: 254px;
+  left: 352px;
+  width: 48px;
+  height: 48px;
+  background-color: #fceced;
+  border-radius: 24px / 24.05px;
+}
+
+.shop-page .text-wrapper-17 {
+  position: absolute;
+  top: 80px;
+  left: calc(50.00% - 203px);
+  width: 102px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #5e3d1d;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-18 {
+  position: absolute;
+  top: 138px;
+  left: calc(50.00% - 203px);
+  width: 68px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-19 {
+  position: absolute;
+  top: 138px;
+  left: calc(50.00% - 50px);
+  width: 89px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-20 {
+  position: absolute;
+  top: 140px;
+  left: calc(50.00% + 193px);
+  width: 56px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-21 {
+  position: absolute;
+  top: 140px;
+  left: calc(50.00% + 422px);
+  width: 125px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-22 {
+  position: absolute;
+  top: 186px;
+  left: calc(50.00% + 422px);
+  width: 195px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-23 {
+  position: absolute;
+  top: 232px;
+  left: calc(50.00% + 422px);
+  width: 143px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .user-terms-condition {
+  position: absolute;
+  top: 186px;
+  left: calc(50.00% + 192px);
+  width: 178px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-24 {
+  position: absolute;
+  top: 232px;
+  left: calc(50.00% + 193px);
+  width: 98px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-25 {
+  position: absolute;
+  top: 184px;
+  left: calc(50.00% - 50px);
+  width: 127px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-26 {
+  position: absolute;
+  top: 230px;
+  left: calc(50.00% - 50px);
+  width: 50px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-27 {
+  position: absolute;
+  top: 277px;
+  left: calc(50.00% - 50px);
+  width: 30px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-28 {
+  position: absolute;
+  top: 184px;
+  left: calc(50.00% - 203px);
+  width: 34px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-29 {
+  top: 230px;
+  left: calc(50.00% - 203px);
+  width: 84px;
+  font-weight: 500;
+  font-size: 15px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  color: #5e3d1d;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-30 {
+  position: absolute;
+  top: 277px;
+  left: calc(50.00% - 203px);
+  width: 52px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #5e3d1d;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-31 {
+  position: absolute;
+  top: 80px;
+  left: calc(50.00% - 50px);
+  width: 192px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #5e3d1d;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-32 {
+  position: absolute;
+  top: 80px;
+  left: calc(50.00% + 193px);
+  width: 163px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #5e3d1d;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-33 {
+  top: 80px;
+  left: calc(50.00% + 422px);
+  width: 126px;
+  font-weight: 600;
+  font-size: 20px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  color: #5e3d1d;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .weui-arrow-outlined {
+  position: absolute;
+  top: 399px;
+  left: 1214px;
+  width: 12px;
+  height: 24px;
+  transform: rotate(90deg);
+  aspect-ratio: 0.5;
+}
+
+.shop-page .vector {
+  position: absolute;
+  width: 59.45%;
+  height: 54.04%;
+  top: 35.16%;
+  left: -3.88%;
+  transform: rotate(-90deg);
+}
+
+.shop-page .vector-wrapper {
+  position: absolute;
+  top: 399px;
+  left: 1299px;
+  width: 12px;
+  height: 24px;
+  transform: rotate(90deg);
+  aspect-ratio: 0.5;
+}
+
+.shop-page .ic-baseline-facebook {
+  left: 132px;
+  position: absolute;
+  top: 266px;
+  width: 24px;
+  height: 24px;
+  aspect-ratio: 1;
+}
+
+.shop-page .iconoir-youtube {
+  position: absolute;
+  top: 266px;
+  left: 190px;
+  width: 24px;
+  height: 24px;
+  aspect-ratio: 1;
+}
+
+.shop-page .mdi-instagram {
+  position: absolute;
+  top: 266px;
+  left: 248px;
+  width: 24px;
+  height: 24px;
+  aspect-ratio: 1;
+}
+
+.shop-page .ic-baseline-tiktok {
+  left: 306px;
+  position: absolute;
+  top: 266px;
+  width: 24px;
+  height: 24px;
+  aspect-ratio: 1;
+}
+
+.shop-page .prime-twitter {
+  position: absolute;
+  top: 268px;
+  left: 367px;
+  width: 19px;
+  height: 19px;
+  aspect-ratio: 1;
+}
+
+.shop-page .fatimah-collection {
+  position: absolute;
+  top: 12px;
+  left: 120px;
+  width: 109px;
+  height: 138px;
+  aspect-ratio: 0.79;
+  object-fit: cover;
+}
+
+.shop-page .group-3 {
+  position: absolute;
+  width: 1219px;
+  height: 67px;
+  top: 2736px;
+  left: 111px;
+  display: flex;
+  gap: 73px;
+}
+
+.shop-page .group-4 {
+  width: 355px;
+  height: 63px;
+  position: relative;
+}
+
+.shop-page .text-wrapper-34 {
+  position: absolute;
+  top: 0;
+  left: 76px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 25px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-35 {
+  position: absolute;
+  top: 39px;
+  left: 76px;
+  width: 275px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .ph-package-light {
+  position: absolute;
+  top: 2px;
+  left: 0;
+  width: 57px;
+  height: 58px;
+  aspect-ratio: 1;
+}
+
+.shop-page .group-5 {
+  margin-top: 1px;
+  width: 359px;
+  height: 62px;
+  position: relative;
+}
+
+.shop-page .text-wrapper-36 {
+  position: absolute;
+  top: 38px;
+  left: 76px;
+  width: 275px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .solar-wallet-outline {
+  position: absolute;
+  top: 5px;
+  left: 0;
+  width: 61px;
+  height: 57px;
+  aspect-ratio: 1;
+}
+
+.shop-page .group-6 {
+  margin-top: 1px;
+  width: 363px;
+  height: 66px;
+  position: relative;
+}
+
+.shop-page .text-wrapper-37 {
+  position: absolute;
+  top: 0;
+  left: 84px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 25px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-38 {
+  position: absolute;
+  top: 37px;
+  left: 84px;
+  width: 275px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .material-symbols {
+  position: absolute;
+  top: 1px;
+  left: 0;
+  width: 65px;
+  height: 65px;
+  aspect-ratio: 1;
+}
+
+.shop-page .auto {
+  position: absolute;
+  height: 1952px;
+  top: 583px;
+  left: 426px;
+  display: flex;
+  align-items: flex-end;
+  min-width: 886px;
+  gap: 29px;
+}
+
+.shop-page .auto-flex {
+  width: 276px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 1952px;
+}
+
+.shop-page .group-7 {
+  width: 276px;
+  height: 477px;
+  position: relative;
+}
+
+.shop-page .group-8 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 276px;
+  height: 477px;
+}
+
+.shop-page .rectangle-4 {
+  position: absolute;
+  top: 327px;
+  left: 0;
+  width: 276px;
+  height: 150px;
+  border: 2px solid;
+  border-color: #d9d9d9;
+}
+
+.shop-page .rectangle-5 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 276px;
+  height: 332px;
+}
+
+.shop-page .group-9 {
+  position: absolute;
+  top: 337px;
+  left: 9px;
+  width: 258px;
+  height: 125px;
+}
+
+.shop-page .group-10 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 210px;
+  height: 125px;
+  display: flex;
+  flex-direction: column;
+  gap: 9.8px;
+}
+
+.shop-page .text-wrapper-39 {
+  width: 65px;
+  height: 22.83px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-40 {
+  width: 204px;
+  height: 50px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-41 {
+  width: 113px;
+  height: 32.61px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .material-symbols-2 {
+  position: absolute;
+  top: 4px;
+  left: 203px;
+  width: 25px;
+  height: 25px;
+  aspect-ratio: 1;
+}
+
+.shop-page .text-wrapper-42 {
+  position: absolute;
+  top: 3px;
+  left: 231px;
+  width: 25px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .group-11 {
+  width: 276px;
+  height: 477px;
+  position: relative;
+  margin-top: 15px;
+}
+
+.shop-page .group-12 {
+  width: 276px;
+  height: 477px;
+  position: relative;
+  margin-top: 14px;
+}
+
+.shop-page .auto-2 {
+  width: 276px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 1460px;
+}
+
+.shop-page .group-13 {
+  position: absolute;
+  top: 2572px;
+  left: 694px;
+  width: 371px;
+  height: 50px;
+}
+
+.shop-page .rectangle-6 {
+  position: absolute;
+  top: 0;
+  left: 44px;
+  width: 50px;
+  height: 50px;
+  background-color: #fad3d8;
+}
+
+.shop-page .text-wrapper-43 {
+  position: absolute;
+  top: 10px;
+  left: calc(50.00% - 120px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-44 {
+  left: calc(50.00% - 66px);
+  position: absolute;
+  top: 10px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-45 {
+  left: calc(50.00% - 10px);
+  position: absolute;
+  top: 10px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-46 {
+  left: calc(50.00% + 98px);
+  position: absolute;
+  top: 10px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .ellipse-6 {
+  position: absolute;
+  top: 29px;
+  left: 229px;
+  width: 3px;
+  height: 3px;
+  background-color: #d9d9d9;
+  border-radius: 1.5px;
+}
+
+.shop-page .ellipse-7 {
+  position: absolute;
+  top: 29px;
+  left: 235px;
+  width: 3px;
+  height: 3px;
+  background-color: #d9d9d9;
+  border-radius: 1.5px;
+}
+
+.shop-page .ellipse-8 {
+  position: absolute;
+  top: 29px;
+  left: 241px;
+  width: 3px;
+  height: 3px;
+  background-color: #d9d9d9;
+  border-radius: 1.5px;
+}
+
+.shop-page .fluent-ios-arrow {
+  position: absolute;
+  top: 13px;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  aspect-ratio: 1;
+}
+
+.shop-page .fluent-ios-arrow-2 {
+  position: absolute;
+  top: 13px;
+  left: 339px;
+  width: 24px;
+  height: 24px;
+  aspect-ratio: 1;
+}
+
+.shop-page .text-wrapper-47 {
+  position: absolute;
+  top: 445px;
+  left: calc(50.00% - 599px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 22px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-48 {
+  position: absolute;
+  top: 524px;
+  left: calc(50.00% - 599px);
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 22px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-49 {
+  position: absolute;
+  top: 452px;
+  left: calc(50.00% - 294px);
+  width: 215px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-50 {
+  position: absolute;
+  top: 453px;
+  left: calc(50.00% + 308px);
+  width: 77px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-51 {
+  position: absolute;
+  top: 452px;
+  left: calc(50.00% + 423px);
+  width: 139px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .rectangle-7 {
+  position: absolute;
+  top: 442px;
+  left: 1113px;
+  width: 199px;
+  height: 43px;
+  border: 2px solid;
+  border-color: #d9d9d9;
+}
+
+.shop-page .group-14 {
+  position: absolute;
+  top: 570px;
+  left: calc(50.00% - 599px);
+  width: 294px;
+  height: 1100px;
+}
+
+.shop-page .text-wrapper-52 {
+  top: 885px;
+  left: calc(50.00% - 117px);
+  width: 17px;
+  font-weight: 500;
+  color: #000000;
+  font-size: 17px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-53 {
+  position: absolute;
+  top: 922px;
+  left: calc(50.00% - 117px);
+  width: 17px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 17px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-54 {
+  top: 959px;
+  left: calc(50.00% - 117px);
+  width: 17px;
+  font-weight: 500;
+  color: #000000;
+  font-size: 17px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-55 {
+  position: absolute;
+  top: 996px;
+  left: calc(50.00% - 117px);
+  width: 20px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 17px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-56 {
+  position: absolute;
+  top: 1035px;
+  left: calc(50.00% - 117px);
+  width: 33px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 17px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-57 {
+  position: absolute;
+  top: 1074px;
+  left: calc(50.00% - 117px);
+  width: 44px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 17px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-58 {
+  top: 299px;
+  left: calc(50.00% - 146px);
+  width: 56px;
+  font-size: 22px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-59 {
+  position: absolute;
+  top: 454px;
+  left: calc(50.00% - 146px);
+  width: 66px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 22px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-60 {
+  position: absolute;
+  top: 838px;
+  left: calc(50.00% - 145px);
+  width: 47px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 22px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-61 {
+  position: absolute;
+  top: 345px;
+  left: calc(50.00% - 146px);
+  width: 169px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 17px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .rectangle-8 {
+  position: absolute;
+  top: 887px;
+  left: 0;
+  width: 21px;
+  height: 22px;
+  border-radius: 5px;
+  border: 1px solid;
+  border-color: #ededed;
+}
+
+.shop-page .rectangle-9 {
+  position: absolute;
+  top: 924px;
+  left: 0;
+  width: 21px;
+  height: 22px;
+  background-color: #ffc7ce;
+  border-radius: 5px;
+}
+
+.shop-page .rectangle-10 {
+  position: absolute;
+  top: 961px;
+  left: 0;
+  width: 21px;
+  height: 22px;
+  border-radius: 5px;
+  border: 1px solid;
+  border-color: #ededed;
+}
+
+.shop-page .rectangle-11 {
+  position: absolute;
+  top: 998px;
+  left: 0;
+  width: 21px;
+  height: 22px;
+  border-radius: 5px;
+  border: 1px solid;
+  border-color: #ededed;
+}
+
+.shop-page .rectangle-12 {
+  position: absolute;
+  top: 1035px;
+  left: 0;
+  width: 21px;
+  height: 22px;
+  border-radius: 5px;
+  border: 1px solid;
+  border-color: #ededed;
+}
+
+.shop-page .rectangle-13 {
+  position: absolute;
+  top: 1072px;
+  left: 0;
+  width: 21px;
+  height: 22px;
+  border-radius: 5px;
+  border: 1px solid;
+  border-color: #ededed;
+}
+
+.shop-page .group-15 {
+  position: absolute;
+  top: 0;
+  left: calc(50.00% - 147px);
+  width: 181px;
+  height: 254px;
+}
+
+.shop-page .text-wrapper-62 {
+  position: absolute;
+  top: 228px;
+  left: calc(50.00% - 60px);
+  width: 85px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 17px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-63 {
+  position: absolute;
+  top: 190px;
+  left: calc(50.00% - 60px);
+  width: 85px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 17px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-64 {
+  position: absolute;
+  top: 152px;
+  left: calc(50.00% - 60px);
+  width: 137px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 17px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-65 {
+  position: absolute;
+  top: 114px;
+  left: calc(50.00% - 60px);
+  width: 85px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 17px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-66 {
+  position: absolute;
+  top: 76px;
+  left: calc(50.00% - 60px);
+  width: 85px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 17px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-67 {
+  position: absolute;
+  top: 38px;
+  left: calc(50.00% - 60px);
+  width: 95px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 17px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-68 {
+  position: absolute;
+  top: 0;
+  left: calc(50.00% - 60px);
+  width: 95px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 17px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .rectangle-14 {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+  border: 1.5px solid;
+  border-color: #efeff0;
+}
+
+.shop-page .rectangle-15 {
+  position: absolute;
+  top: 78px;
+  left: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+  border: 1.5px solid;
+  border-color: #efeff0;
+}
+
+.shop-page .rectangle-16 {
+  position: absolute;
+  top: 116px;
+  left: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+  border: 1.5px solid;
+  border-color: #efeff0;
+}
+
+.shop-page .rectangle-17 {
+  position: absolute;
+  top: 154px;
+  left: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+  border: 1.5px solid;
+  border-color: #efeff0;
+}
+
+.shop-page .rectangle-18 {
+  position: absolute;
+  top: 192px;
+  left: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+  border: 1.5px solid;
+  border-color: #efeff0;
+}
+
+.shop-page .rectangle-19 {
+  position: absolute;
+  top: 230px;
+  left: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+  border: 1.5px solid;
+  border-color: #efeff0;
+}
+
+.shop-page .rectangle-20 {
+  position: absolute;
+  top: 2px;
+  left: 0;
+  width: 22px;
+  height: 22px;
+  background-color: #ffc7ce;
+  border-radius: 5px;
+}
+
+.shop-page .ellipse-9 {
+  position: absolute;
+  top: 500px;
+  left: 0;
+  width: 26px;
+  height: 26px;
+}
+
+.shop-page .ellipse-10 {
+  position: absolute;
+  top: 539px;
+  left: 0;
+  width: 26px;
+  height: 26px;
+}
+
+.shop-page .ellipse-11 {
+  position: absolute;
+  top: 505px;
+  left: 5px;
+  width: 16px;
+  height: 16px;
+  background-color: #000000;
+  border-radius: 8px;
+}
+
+.shop-page .ellipse-12 {
+  position: absolute;
+  top: 544px;
+  left: 5px;
+  width: 16px;
+  height: 16px;
+  background-color: #10a800;
+  border-radius: 8px;
+}
+
+.shop-page .ellipse-wrapper {
+  position: absolute;
+  top: 578px;
+  left: 0;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  background-image: url(https://c.animaapp.com/ZcpmsEza/img/ellipse-22-5.svg);
+  background-size: 100% 100%;
+}
+
+.shop-page .ellipse-13 {
+  margin-top: 5px;
+  width: 16px;
+  height: 16px;
+  margin-left: 5px;
+  background-color: #e7001e;
+  border-radius: 8px;
+}
+
+.shop-page .div-wrapper {
+  position: absolute;
+  top: 617px;
+  left: 0;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  background-image: url(https://c.animaapp.com/ZcpmsEza/img/ellipse-22-5.svg);
+  background-size: 100% 100%;
+}
+
+.shop-page .ellipse-14 {
+  background-color: #a6a6a6;
+  margin-top: 5px;
+  width: 16px;
+  height: 16px;
+  margin-left: 5px;
+  border-radius: 8px;
+}
+
+.shop-page .group-16 {
+  position: absolute;
+  top: 656px;
+  left: 0;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  background-image: url(https://c.animaapp.com/ZcpmsEza/img/ellipse-22-5.svg);
+  background-size: 100% 100%;
+}
+
+.shop-page .ellipse-15 {
+  background-color: #fffacf;
+  margin-top: 5px;
+  width: 16px;
+  height: 16px;
+  margin-left: 5px;
+  border-radius: 8px;
+}
+
+.shop-page .group-17 {
+  position: absolute;
+  top: 695px;
+  left: 0;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  background-image: url(https://c.animaapp.com/ZcpmsEza/img/ellipse-22-5.svg);
+  background-size: 100% 100%;
+}
+
+.shop-page .ellipse-16 {
+  background-color: #4f92ff;
+  margin-top: 5px;
+  width: 16px;
+  height: 16px;
+  margin-left: 5px;
+  border-radius: 8px;
+}
+
+.shop-page .group-18 {
+  position: absolute;
+  top: 734px;
+  left: 0;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  background-image: url(https://c.animaapp.com/ZcpmsEza/img/ellipse-22-5.svg);
+  background-size: 100% 100%;
+}
+
+.shop-page .ellipse-17 {
+  background-color: #ffb9c2;
+  margin-top: 5px;
+  width: 16px;
+  height: 16px;
+  margin-left: 5px;
+  border-radius: 8px;
+}
+
+.shop-page .group-19 {
+  position: absolute;
+  top: 773px;
+  left: 0;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  background-image: url(https://c.animaapp.com/ZcpmsEza/img/ellipse-22-5.svg);
+  background-size: 100% 100%;
+}
+
+.shop-page .ellipse-18 {
+  background-color: #f6f6f6;
+  margin-top: 5px;
+  width: 16px;
+  height: 16px;
+  margin-left: 5px;
+  border-radius: 8px;
+}
+
+.shop-page .line-3 {
+  position: absolute;
+  top: 394px;
+  left: 191px;
+  width: 86px;
+  height: 6px;
+}
+
+.shop-page .line-4 {
+  position: absolute;
+  top: 394px;
+  left: 2px;
+  width: 41px;
+  height: 6px;
+}
+
+.shop-page .line-5 {
+  position: absolute;
+  top: 394px;
+  left: 67px;
+  width: 100px;
+  height: 6px;
+}
+
+.shop-page .ellipse-19 {
+  position: absolute;
+  top: 387px;
+  left: 169px;
+  width: 20px;
+  height: 20px;
+  background-color: #ffc7ce;
+  border-radius: 10px;
+  border: 1px solid;
+}
+
+.shop-page .ellipse-20 {
+  position: absolute;
+  top: 387px;
+  left: 45px;
+  width: 20px;
+  height: 20px;
+  background-color: #ffc7ce;
+  border-radius: 10px;
+  border: 1px solid;
+}
+
+.shop-page .group-wrapper {
+  position: absolute;
+  top: 508px;
+  left: 872px;
+  width: 255px;
+  height: 43px;
+  display: flex;
+  justify-content: center;
+  background-color: #f6f5f1;
+}
+
+.shop-page .group-20 {
+  margin-top: 10px;
+  width: 240px;
+  height: 23px;
+  margin-left: 3px;
+  position: relative;
+}
+
+.shop-page .text-wrapper-69 {
+  top: 0;
+  left: calc(50.00% - 120px);
+  width: 218px;
+  font-size: 15px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .material-symbols-3 {
+  position: absolute;
+  top: 3px;
+  left: 220px;
+  width: 18px;
+  height: 18px;
+  aspect-ratio: 1;
+}
+
+.shop-page .group-21 {
+  position: absolute;
+  top: 508px;
+  left: 661px;
+  width: 102px;
+  height: 43px;
+  display: flex;
+  justify-content: center;
+  background-color: #f6f5f1;
+}
+
+.shop-page .group-22 {
+  margin-top: 10px;
+  width: 61px;
+  height: 23px;
+  margin-left: 1px;
+  position: relative;
+}
+
+.shop-page .text-wrapper-70 {
+  top: 0;
+  left: calc(50.00% - 30px);
+  width: 35px;
+  font-size: 15px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .material-symbols-4 {
+  position: absolute;
+  top: 3px;
+  left: 41px;
+  width: 18px;
+  height: 18px;
+  aspect-ratio: 1;
+}
+
+.shop-page .group-23 {
+  position: absolute;
+  top: 508px;
+  left: 524px;
+  width: 121px;
+  height: 43px;
+  display: flex;
+  justify-content: center;
+  background-color: #f6f5f1;
+}
+
+.shop-page .group-24 {
+  margin-top: 10px;
+  width: 87px;
+  height: 23px;
+  margin-left: 2px;
+  position: relative;
+}
+
+.shop-page .text-wrapper-71 {
+  position: absolute;
+  top: 0;
+  left: calc(50.00% - 44px);
+  width: 60px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .material-symbols-5 {
+  position: absolute;
+  top: 3px;
+  left: 67px;
+  width: 18px;
+  height: 18px;
+  aspect-ratio: 1;
+}
+
+.shop-page .material-symbols-6 {
+  position: absolute;
+  top: 575px;
+  left: 124px;
+  width: 16px;
+  height: 16px;
+  aspect-ratio: 1;
+}
+
+.shop-page .material-symbols-7 {
+  position: absolute;
+  top: 1497px;
+  left: 124px;
+  width: 16px;
+  height: 16px;
+  aspect-ratio: 1;
+}
+
+.shop-page .text-wrapper-72 {
+  top: 1070px;
+  left: calc(50.00% - 565px);
+  width: 51px;
+  font-size: 17px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-73 {
+  top: 1109px;
+  left: calc(50.00% - 565px);
+  width: 56px;
+  font-size: 17px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-74 {
+  top: 1148px;
+  left: calc(50.00% - 565px);
+  width: 56px;
+  font-size: 17px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-75 {
+  top: 1187px;
+  left: calc(50.00% - 565px);
+  width: 56px;
+  font-size: 17px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-76 {
+  position: absolute;
+  top: 1226px;
+  left: calc(50.00% - 565px);
+  width: 66px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 17px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-77 {
+  top: 1265px;
+  left: calc(50.00% - 565px);
+  width: 66px;
+  font-size: 17px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-78 {
+  top: 1304px;
+  left: calc(50.00% - 565px);
+  width: 66px;
+  font-size: 17px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .text-wrapper-79 {
+  top: 1343px;
+  left: calc(50.00% - 565px);
+  width: 66px;
+  font-size: 17px;
+  position: absolute;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .group-25 {
+  position: absolute;
+  top: 508px;
+  left: 778px;
+  width: 79px;
+  height: 43px;
+  display: flex;
+  background-color: #f6f5f1;
+}
+
+.shop-page .group-26 {
+  margin-top: 10px;
+  width: 42px;
+  margin-left: 20px;
+  display: flex;
+  gap: 8px;
+}
+
+.shop-page .text-wrapper-80 {
+  width: 14px;
+  height: 23px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shop-page .material-symbols-8 {
+  margin-top: 3px;
+  width: 18px;
+  height: 18px;
+  aspect-ratio: 1;
+}

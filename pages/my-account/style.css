@@ -1,0 +1,196 @@
+/* === Fatimah Collection My Account (Responsive + Hover Effect) === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #e5e4e2;
+  color: #5e3d1d;
+  display: flex;
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+/* === Sidebar === */
+.sidebar {
+  width: 280px;
+  background-color: #5e3d1d;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+}
+
+.sidebar-header {
+  text-align: center;
+}
+
+.sidebar-header img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 3px solid #fad3d8;
+  object-fit: cover;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+.sidebar-header img:hover {
+  transform: scale(1.1);
+}
+
+.sidebar-header h2 {
+  font-size: 20px;
+  color: #fad3d8;
+  margin-bottom: 30px;
+}
+
+.nav-link {
+  display: block;
+  padding: 12px 18px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  color: #fff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  background-color: #fad3d8;
+  color: #5e3d1d;
+  transform: translateX(6px);
+}
+
+.nav-link.active {
+  background-color: #fad3d8;
+  color: #5e3d1d;
+}
+
+/* === Content === */
+.content {
+  flex: 1;
+  padding: 40px 60px;
+  background-color: #fff;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.content h1 {
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #5e3d1d;
+  box-shadow: 0 0 6px rgba(94, 61, 29, 0.3);
+  outline: none;
+}
+
+.btn-primary {
+  background-color: #5e3d1d;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #fad3d8;
+  color: #5e3d1d;
+  transform: scale(1.05);
+}
+
+/* === Footer Info === */
+.footer-info {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: #e5e4e2;
+  border-top: 2px solid #5e3d1d;
+  font-size: 14px;
+}
+
+/* === Responsive Layout === */
+@media (max-width: 992px) {
+  body {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .sidebar-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .sidebar-header img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .sidebar h2 {
+    font-size: 16px;
+  }
+
+  .nav-link {
+    display: inline-block;
+    margin: 5px;
+    padding: 8px 14px;
+  }
+
+  .content {
+    padding: 20px;
+    border-radius: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .sidebar-header img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .nav-link {
+    display: block;
+    margin: 8px auto;
+    width: 80%;
+  }
+}
